@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ariel Lens | Fotografía Profesional & Portafolio</title>
+    <meta name="description" content="Portafolio profesional de fotografía artística. Capturando bodas, conciertos, retratos y eventos con un enfoque cinematográfico y sofisticado.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">ARIEL</span>LENS
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="nav-link active" id="link-hero">Inicio</a></li>
+                    <li><a href="#galeria" class="nav-link" id="link-galeria">Galería</a></li>
+                    <li><a href="#servicios" class="nav-link" id="link-servicios">Servicios</a></li>
+                    <li><a href="#sobre-mi" class="nav-link" id="link-sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#contacto" class="nav-link" id="link-contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-bg" style="background-image: linear-gradient(to bottom, rgba(10, 10, 10, 0.4), rgba(10, 10, 10, 0.95)), url('assets/landscape.png');"></div>
+        <div class="hero-content">
+            <span class="hero-subtitle">Fotógrafo Profesional & Artístico</span>
+            <h1 class="hero-title">Capturando la esencia de los <span>momentos</span> eternos</h1>
+            <p class="hero-description">Especializado en narrar historias a través del lente. Capturas cinematográficas de bodas, la energía eléctrica de los conciertos y la profundidad de los retratos editoriales.</p>
+            <div class="hero-actions">
+                <a href="#galeria" class="btn btn-primary">Ver Portafolio</a>
+                <a href="#contacto" class="btn btn-outline">Reserva una Sesión</a>
+            </div>
+        </div>
+        <a href="#galeria" class="scroll-down" aria-label="Desplazarse hacia abajo">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Desplazar</span>
+        </a>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding" id="galeria">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Galería</span>
+                <h2 class="section-title">Trabajos Recientes</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Una selección de mis mejores capturas organizadas por especialidad. Haz clic en cualquier imagen para verla en pantalla completa.</p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">Todo</button>
+                <button class="filter-btn" data-filter="bodas">Bodas</button>
+                <button class="filter-btn" data-filter="conciertos">Conciertos</button>
+                <button class="filter-btn" data-filter="retratos">Retratos</button>
+                <button class="filter-btn" data-filter="paisajes">Paisajes</button>
+                <button class="filter-btn" data-filter="eventos">Eventos</button>
+            </div>
+
+            <!-- Masonry-like Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                
+                <!-- Item 1: Bodas -->
+                <div class="gallery-item item-wide" data-category="bodas">
+                    <img src="assets/wedding.png" alt="Boda dorada en el atardecer" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Bodas</span>
+                            <h3 class="gallery-item-title">Amor al Atardecer</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Conciertos -->
+                <div class="gallery-item" data-category="conciertos">
+                    <img src="assets/concert.png" alt="Concierto de rock con iluminación de luces de neón" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Conciertos</span>
+                            <h3 class="gallery-item-title">Energía de Neón</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Retratos -->
+                <div class="gallery-item item-tall" data-category="retratos">
+                    <img src="assets/portrait.png" alt="Retrato editorial de moda en estudio" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Retratos</span>
+                            <h3 class="gallery-item-title">Sombras y Retratos</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Paisajes -->
+                <div class="gallery-item" data-category="paisajes">
+                    <img src="assets/landscape.png" alt="Vía láctea sobre montañas reflejadas en un lago" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Paisajes</span>
+                            <h3 class="gallery-item-title">Reflejos del Cosmos</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5: Eventos -->
+                <div class="gallery-item item-wide" data-category="eventos">
+                    <img src="assets/event.png" alt="Rooftop cocktail party con el skyline de la ciudad" loading="lazy">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Eventos</span>
+                            <h3 class="gallery-item-title">Luces de la Ciudad</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 (Mockup from wedding) -->
+                <div class="gallery-item" data-category="bodas">
+                    <img src="assets/wedding.png" alt="Detalle de anillos y manos de novios" loading="lazy" style="filter: hue-rotate(15deg) contrast(1.1);">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Bodas</span>
+                            <h3 class="gallery-item-title">Detalles Eternos</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 (Mockup from concert) -->
+                <div class="gallery-item item-tall" data-category="conciertos">
+                    <img src="assets/concert.png" alt="Guitarrista silueta en escenario" loading="lazy" style="filter: grayscale(1) contrast(1.2);">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Conciertos</span>
+                            <h3 class="gallery-item-title">Silueta Eléctrica</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 (Mockup from portrait) -->
+                <div class="gallery-item" data-category="retratos">
+                    <img src="assets/portrait.png" alt="Retrato exterior de moda" loading="lazy" style="filter: sepia(0.2) contrast(1.05);">
+                    <div class="gallery-item-overlay">
+                        <div class="gallery-item-info">
+                            <span class="gallery-item-category">Retratos</span>
+                            <h3 class="gallery-item-title">Mirada Atenta</h3>
+                        </div>
+                        <div class="gallery-item-action">
+                            <i class="fa-solid fa-expand"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="servicios">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Servicios & Tarifas</span>
+                <h2 class="section-title">Paquetes Disponibles</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Ofrezco tarifas claras y servicios profesionales adaptados a tus necesidades. Cada paquete está diseñado para garantizar la máxima calidad.</p>
+            </div>
+
+            <div class="services-grid">
+                
+                <!-- Service 1: Bodas -->
+                <div class="service-card">
+                    <div class="service-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3 class="service-name">Bodas & Aniversarios</h3>
+                    <div class="service-price">
+                        <span class="currency">$</span>
+                        <span class="price-val">1,200</span>
+                        <span class="price-period">/ Evento</span>
+                    </div>
+                    <p class="service-description">Cobertura cinematográfica completa del día más importante de tu vida.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Cobertura de hasta 8 horas</li>
+                        <li><i class="fa-solid fa-check"></i> Dos fotógrafos profesionales</li>
+                        <li><i class="fa-solid fa-check"></i> 300+ fotos editadas en alta resolución</li>
+                        <li><i class="fa-solid fa-check"></i> Galería en línea privada (1 año)</li>
+                        <li><i class="fa-solid fa-check"></i> Sesión pre-boda (Love Story) incluida</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-block btn-primary select-service" data-service="Boda & Aniversario">Reservar Paquete</a>
+                </div>
+
+                <!-- Service 2: Conciertos -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-guitar"></i>
+                    </div>
+                    <h3 class="service-name">Conciertos & Bandas</h3>
+                    <div class="service-price">
+                        <span class="currency">$</span>
+                        <span class="price-val">450</span>
+                        <span class="price-period">/ Show</span>
+                    </div>
+                    <p class="service-description">Capturas dinámicas con la vibración, luces y adrenalina de la música en vivo.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Cobertura completa del concierto</li>
+                        <li><i class="fa-solid fa-check"></i> Fotos en foso y desde el público</li>
+                        <li><i class="fa-solid fa-check"></i> 60+ fotos editadas con estilo rockero</li>
+                        <li><i class="fa-solid fa-check"></i> Entrega rápida en 48 horas</li>
+                        <li><i class="fa-solid fa-check"></i> Formatos optimizados para redes y prensa</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-block btn-outline select-service" data-service="Concierto / Banda">Reservar Paquete</a>
+                </div>
+
+                <!-- Service 3: Eventos -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <h3 class="service-name">Eventos Sociales & Corp.</h3>
+                    <div class="service-price">
+                        <span class="currency">$</span>
+                        <span class="price-val">600</span>
+                        <span class="price-period">/ Evento</span>
+                    </div>
+                    <p class="service-description">Fotografía profesional para corporativos, cumpleaños, inauguraciones y galas.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Cobertura de hasta 5 horas</li>
+                        <li><i class="fa-solid fa-check"></i> Fotos espontáneas y posados grupales</li>
+                        <li><i class="fa-solid fa-check"></i> 150+ fotos editadas digitalmente</li>
+                        <li><i class="fa-solid fa-check"></i> Descarga digital directa en alta calidad</li>
+                        <li><i class="fa-solid fa-check"></i> Entrega en 5 días laborables</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-block btn-outline select-service" data-service="Evento Social / Corporativo">Reservar Paquete</a>
+                </div>
+
+                <!-- Service 4: Retratos -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-camera-retro"></i>
+                    </div>
+                    <h3 class="service-name">Retratos & Moda</h3>
+                    <div class="service-price">
+                        <span class="currency">$</span>
+                        <span class="price-val">250</span>
+                        <span class="price-period">/ Sesión</span>
+                    </div>
+                    <p class="service-description">Books personales, fotografía de moda editorial o retratos corporativos de alta calidad.</p>
+                    <ul class="service-features">
+                        <li><i class="fa-solid fa-check"></i> Sesión de 2 horas en estudio o locación</li>
+                        <li><i class="fa-solid fa-check"></i> Hasta 3 cambios de vestuario</li>
+                        <li><i class="fa-solid fa-check"></i> 20 imágenes con retoque editorial premium</li>
+                        <li><i class="fa-solid fa-check"></i> Asesoría de pose y estilo</li>
+                        <li><i class="fa-solid fa-check"></i> Entrega en 7 días laborables</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-block btn-outline select-service" data-service="Retrato / Editorial">Reservar Paquete</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-section section-padding" id="sobre-mi">
+        <div class="section-container">
+            <div class="about-grid">
+                
+                <!-- Left: Portrait Image -->
+                <div class="about-image-wrapper">
+                    <div class="about-image-frame">
+                        <img src="assets/photographer.png" alt="Ariel Lens - Fotógrafo" class="about-image">
+                    </div>
+                    <!-- Experience badge -->
+                    <div class="experience-badge-floating">
+                        <span class="exp-years">8+</span>
+                        <span class="exp-text">Años de<br>Trayectoria</span>
+                    </div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="about-content">
+                    <span class="section-tag">Sobre Mí</span>
+                    <h2 class="section-title">El Ojo Detrás del Lente</h2>
+                    <div class="section-divider align-left"></div>
+                    
+                    <p class="about-bio">
+                        Hola, soy <strong>Ariel</strong>, apasionado por capturar la belleza, las emociones y la energía de la vida a través de mi cámara. Con más de 8 años de experiencia en el mundo de la fotografía profesional, he aprendido a buscar esa fracción de segundo que cuenta una historia por sí misma.
+                    </p>
+                    
+                    <p class="about-bio">
+                        Mi enfoque combina la estética del cine documental con la precisión técnica de la fotografía de estudio. No solo tomo fotos; busco componer obras de arte visuales que revivan las sensaciones de ese día especial o transmitan el carácter de un artista en el escenario.
+                    </p>
+
+                    <!-- Equipment Details -->
+                    <div class="equipment-section">
+                        <h4 class="equipment-title"><i class="fa-solid fa-box-open"></i> Mi Equipo Principal:</h4>
+                        <ul class="equipment-list">
+                            <li><strong>Cámara:</strong> Sony A7R V (61 megapíxeles para máximo detalle)</li>
+                            <li><strong>Lentes:</strong> Sony FE 24-70mm f/2.8 GM II & FE 85mm f/1.2 GM</li>
+                            <li><strong>Iluminación:</strong> Flashes Profoto B10X Plus Studio</li>
+                            <li><strong>Dron:</strong> DJI Mavic 3 Pro (Tomas aéreas en 4K)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Statistics Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h3 class="stat-number">150+</h3>
+                            <p class="stat-label">Bodas Cubiertas</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">200+</h3>
+                            <p class="stat-label">Conciertos y Shows</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">40k+</h3>
+                            <p class="stat-label">Fotos Entregadas</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contacto">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Contacto</span>
+                <h2 class="section-title">¿Tienes un proyecto en mente?</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Hablemos sobre tus ideas. Completa el formulario de abajo y te responderé en menos de 24 horas para empezar a planificar tu sesión fotográfica.</p>
+            </div>
+
+            <div class="contact-grid">
+                
+                <!-- Contact info card -->
+                <div class="contact-info-card">
+                    <h3 class="info-card-title">Información de Contacto</h3>
+                    <p class="info-card-desc">Si prefieres escribirme directamente o coordinar una llamada telefónica, utiliza los siguientes canales:</p>
+                    
+                    <ul class="info-links-list">
+                        <li>
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-text">
+                                <span>Correo Electrónico</span>
+                                <a href="mailto:hola@ariellens.com">hola@ariellens.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-text">
+                                <span>Llámanos / WhatsApp</span>
+                                <a href="tel:+5491123456789">+54 9 11 2345 6789</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-text">
+                                <span>Ubicación</span>
+                                <p>Buenos Aires, Argentina (Disponible para viajes internacionales)</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="social-links-wrapper">
+                        <span>Mis Redes Sociales:</span>
+                        <div class="social-icons">
+                            <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-icon-btn"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="https://youtube.com" target="_blank" aria-label="YouTube" class="social-icon-btn"><i class="fa-brands fa-youtube"></i></a>
+                            <a href="https://twitter.com" target="_blank" aria-label="Twitter" class="social-icon-btn"><i class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder=" " required autocomplete="name">
+                                <label for="name">Nombre Completo</label>
+                                <span class="error-msg">Por favor ingresa tu nombre</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email">
+                                <label for="email">Correo Electrónico</label>
+                                <span class="error-msg">Por favor ingresa un correo electrónico válido</span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select id="service" name="service" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="Boda & Aniversario">Boda & Aniversario</option>
+                                    <option value="Concierto / Banda">Conciertos & Música</option>
+                                    <option value="Evento Social / Corporativo">Eventos Sociales & Corp.</option>
+                                    <option value="Retrato / Editorial">Retratos & Moda</option>
+                                    <option value="Otro">Otro servicio personalizado</option>
+                                </select>
+                                <label for="service">Servicio de Interés</label>
+                                <span class="error-msg">Por favor selecciona un servicio</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="date" name="date" placeholder=" " onfocus="(this.type='date')" onblur="if(!this.value)this.type='text'">
+                                <label for="date">Fecha Estimada (Opcional)</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="message">Cuéntame sobre tu proyecto / evento...</label>
+                            <span class="error-msg">Por favor escribe un mensaje descriptivo</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-submit" id="submitBtn">
+                            <span class="btn-text">Enviar Mensaje</span>
+                            <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo"><span class="logo-accent">ARIEL</span>LENS</a>
+                <p>Capturando momentos efímeros y transformándolos en recuerdos eternos.</p>
+            </div>
+            
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 Ariel Lens. Todos los derechos reservados. Diseñado con pasión.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar galería"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Siguiente imagen"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg" class="lightbox-image">
+            <div class="lightbox-caption" id="lightboxCaption">
+                <span class="lightbox-cat" id="lightboxCat">Categoría</span>
+                <h4 class="lightbox-title" id="lightboxTitle">Título de la foto</h4>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification for Form Success -->
+    <div class="toast-notification" id="toastNotification">
+        <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="toast-content">
+            <h4>¡Mensaje Enviado!</h4>
+            <p>Gracias por contactarme, te responderé a la brevedad.</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
